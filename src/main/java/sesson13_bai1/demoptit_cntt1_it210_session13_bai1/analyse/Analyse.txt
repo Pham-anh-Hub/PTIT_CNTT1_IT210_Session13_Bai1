@@ -1,0 +1,14 @@
+Phần 1
+Phân tích
+    1. Mỗi hệ quản trị CSDL (MySQL, PostgreSQL, Oracle...) có:
+       + Cú pháp SQL khác nhau
+       + Kiểu dữ liệu khác nhau
+       + Cách tạo bảng khác nhau
+
+   2. hibernate.dialect dùng để:
+      + Chỉ định ngôn ngữ SQL phù hợp với DB
+      + Hibernate sẽ dựa vào đó để:
+      + Sinh câu lệnh CREATE TABLE
+      + Mapping kiểu dữ liệu (String -->  VARCHAR, v.v.)
+
+      --> thuộc tính giúp tự tạo bảng
